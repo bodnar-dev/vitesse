@@ -63,3 +63,4 @@ onlyBuiltDependencies:
   - cypress
   - esbuild
   - simple-git-hooks
+trustLockfile: true
